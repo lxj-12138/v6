@@ -8800,7 +8800,8 @@ def main():
             pass
         app.quit()
         return 130
-
+    
+print("程序已退出")
 
 if __name__ == "__main__":
     try:
