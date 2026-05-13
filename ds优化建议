@@ -1,0 +1,175 @@
+                         
+● 基于对代码的全面审查，以下是可以继续优化的方向，按优先级分为三个层次： 
+                                                                        
+  ---                                                                    
+  一、架构层面（重构类）  
+                                                                         
+  1. 单文件拆分                                                          
+                                                                         
+  当前整个应用 ~5800 行挤在一个 .py 文件中。建议拆分为模块：             
+  market_research/
+  ├── main.py              # 入口
+  ├── ui/
+  │   ├── main_window.py   # MainWindow
+  │   ├── api_tab.py       # API 配置页
+  │   ├── research_tab.py  # 调研设置页
+  │   ├── result_tab.py    # 调研结果页
+  │   └── history_tab.py   # 历史记录页
+  ├── core/
+  │   ├── llm_client.py    # DeepSeekClient（可抽象为基类）
+  │   ├── prompt_builder.py
+  │   ├── report_optimizer.py
+  │   └── search.py        # 搜索来源归一化
+  ├── export/
+  │   ├── word_exporter.py
+  │   └── pdf_exporter.py
+  ├── utils/
+  │   ├── logging.py
+  │   └── text_helpers.py
+  └── config.json
+
+  2. DeepSeekClient 命名和架构不当
+
+  类名叫 DeepSeekClient，但实际支持 Qwen、GLM、以及 OpenAI
+  兼容接口，就是没有真正支持 DeepSeek。建议抽象为 LLM 适配器模式：
+
+  class BaseLLMAdapter(ABC):
+      @abstractmethod
+      def chat(self, ...): ...
+
+      @abstractmethod
+      def supports_web_search(self) -> bool: ...
+
+      @abstractmethod
+      def fetch_search_sources(self, ...) -> list: ...
+
+  class QwenAdapter(BaseLLMAdapter): ...
+  class GLMAdapter(BaseLLMAdapter): ...
+  class OpenAIAdapter(BaseLLMAdapter): ...
+
+  这样可以方便扩展新模型（如 DeepSeek、Claude、Gemini 等）。
+
+  ---
+  二、功能层面（增强类）
+
+  3. 联网搜索能力不对等
+
+  目前只有 GLM 支持独立的 fetch_search_sources()（通过 /web_search
+  端点），Qwen 的内嵌搜索无法获取结构化来源列表展示在侧边栏，而自定义
+  OpenAI 兼容模型完全没有搜索能力。
+
+  可以独立出一个通用搜索层，例如集成免费的搜索引擎
+  API（SearXNG、DuckDuckGo 等），让所有模型都能获得搜索来源。
+
+  4. ReportOptimizer 本地修复未接入主流程
+
+  ReportOptimizer.local_fix() 已实现（清理空行、修复表格），但主流程
+  ResearchThread.run() 只调用了
+  ReportOptimizer.optimize()（仅补充标题），local_fix
+  根本没被调用。应该先执行 local_fix 再放给 AI 做二次优化。
+
+  5. 批量调研能力缺失
+
+  当前一次只能调研一个标的。实际工作场景中经常需要批量生成多个标的的调研
+  报告。可以加入：
+  - 支持从文件（CSV/TXT）导入多个调研对象
+  - 队列式批量运行
+  - 进度条显示批次进度
+
+  6. 搜索阶段无进度反馈
+
+  在 fetch_search_sources 期间（尤其是 GLM 模型），UI 完全静止，用户不知
+  道发生了什么。应加入搜索阶段的状态提示（"正在检索采购来源…"）。
+
+  7. 用户指定的规格型号没有强制约束模板输出
+
+  代码中已构建了 spec_model 到 prompt 的注入，但模板骨架（如
+  _build_material_standard）中的表格占位符仍为 [产品/型号]
+  这种通用占位，没有强制模型围绕用户输入的规格型号展开。建议将 spec_model
+   直接插入到模板表格的表头或附近。
+
+  ---
+  三、体验层面（UX/稳定性类）
+
+  8. 错误重试策略过于简单
+
+  当前重试是固定间隔 RETRY_DELAY * (attempt + 1)（2s、4s、6s），没有：
+  - 指数退避 + 随机抖动（避免 thundering herd）
+  - 读取 Retry-After 响应头（429 限流时）
+  - 可重试错误分类（429/502/503 应等待更久，401/403/404
+  不应重试——这个目前正确）
+
+  9. API Key 明文存储
+
+  config.json 中 API Key 仅做简单的字典存取，无任何加密。建议使用
+  cryptography 库或系统密钥链（Windows Credential Manager / macOS
+  Keychain）做加密存储。
+
+  10. 窗口大小未记忆
+
+  每次启动都重置为 1200×850
+  并居中，关闭时未保存窗口大小和位置。可以存储到 config.json 中：
+
+  def closeEvent(self):
+      self.config["window_geometry"] = {
+          "x": self.x(), "y": self.y(),
+          "w": self.width(), "h": self.height()
+      }
+      ...
+
+  11. 缺少深色模式
+
+  目前 UI 主题色硬编码为浅蓝色系。建议抽象为主题系统（LightTheme /
+  DarkTheme），用户可切换。
+
+  12. 历史记录详情不支持原地编辑
+
+  查看历史记录时如果想微调报告内容（比如改一个数字），目前只能"编辑并重新
+  调研"（重回调研页重新跑一遍 AI），无法直接修改报告文本后重新导出。
+
+  13. 无调研模板自定义能力
+
+  三个模板（标准、详细、用户自定义字数）是内置的，用户无法创建、编辑、保
+  存自定义模板。采购工作中经常有单位内部固定的报告模板格式，这个需求会很
+  大。
+
+  14. PDF 导出字体未嵌入
+
+  当前 PDF 导出使用
+  QTextDocument.print_()，依赖系统字体。如果用户系统没有"微软雅黑"，PDF
+  会回退到无衬线体。建议嵌入字体或改用 weasyprint / reportlab 等方案。
+
+  ---
+  四、性能层面
+
+  15. 大报告渲染卡顿
+
+  QTextBrowser 对超大
+  HTML（万字以上的长篇报告）渲染会明显卡顿。可以考虑：
+  - 对已渲染的 Markdown HTML 做缓存，仅在内容变更时重新渲染
+  - 超过一定长度时分页展示
+
+  16. 历史记录全量加载
+
+  当历史记录积累到数百条时，一次性加载所有 JSON 并解析会变慢。建议：
+  - 列表仅加载摘要（标题+日期），详情懒加载
+  - 列表使用虚拟滚动（当前是普通的 QListWidget）
+
+  ---
+  最值得优先做的三件事（投入产出比最高）：
+
+  ┌───────┬──────────┬──────────────────────────────────────────────┐
+  │ 优先  │  优化项  │                     理由                     │
+  │  级   │          │                                              │
+  ├───────┼──────────┼──────────────────────────────────────────────┤
+  │ ★★★   │ 模块拆分 │ 当前单文件已到维护瓶颈，后续任何改动都会越来 │
+  │       │          │ 越困难                                       │
+  ├───────┼──────────┼──────────────────────────────────────────────┤
+  │ ★★★   │ 通用搜索 │ 让所有模型都能展示搜索来源，直接提升核心功能 │
+  │       │ 层       │ 价值                                         │
+  ├───────┼──────────┼──────────────────────────────────────────────┤
+  │ ★★☆   │ 接通 loc │ 一行改动即可让本地修复生效，立即改善输出质量 │
+  │       │ al_fix   │                                              │
+  └───────┴──────────┴──────────────────────────────────────────────┘
+
+  需要我帮你实现其中任何一项吗？

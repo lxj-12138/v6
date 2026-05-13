@@ -1,0 +1,439 @@
+2026-05-06 11:04:53 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:04:55 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 11:04:55 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=2
+2026-05-06 11:04:55 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=3
+2026-05-06 11:05:00 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:05:01 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 11:05:01 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=1
+2026-05-06 11:05:01 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 11:05:02 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:05:03 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:05:03 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:05:04 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:05:05 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:05:07 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:13:00 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:22:13 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:22:29 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:22:30 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 11:22:30 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=3
+2026-05-06 11:22:30 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=4
+2026-05-06 11:22:33 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:22:33 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:22:34 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:22:34 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:22:35 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:26:30 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:27:02 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 11:27:02 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 11:27:03 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=1
+2026-05-06 11:27:03 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 11:27:15 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260506112715-469 | 调研对象=国产电脑 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购
+2026-05-06 11:27:15 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260506112715-469 | 模型=qwen-plus | 提示词字数=2297
+2026-05-06 11:27:16 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260506112715-469 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-06 11:27:16 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260506112715-469 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=2658 | use_search=是 | temperature=0.7
+2026-05-06 11:27:54 | INFO | MainThread | market_research_app | 事件=请求取消调研 | 请求ID=RES-20260506112715-469 | 模型=qwen-plus
+2026-05-06 11:27:54 | INFO | Dummy-2 | market_research_app | 事件=API调用已取消 | 请求ID=RES-20260506112715-469 | 模型=qwen-plus | 尝试次数=1 | 耗时毫秒=38488
+2026-05-06 11:27:54 | INFO | Dummy-2 | market_research_app | 事件=调研线程已取消 | 请求ID=RES-20260506112715-469 | 耗时毫秒=39313
+2026-05-06 11:27:54 | INFO | MainThread | market_research_app | 事件=调研已取消并保留部分内容 | 请求ID=RES-20260506112715-469 | 耗时毫秒=39355 | 保留字数=2407
+2026-05-06 11:27:58 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 11:28:15 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:09:33 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:09:35 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:09:35 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=9
+2026-05-06 15:09:35 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=10
+2026-05-06 15:09:43 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:09:44 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:09:44 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=1
+2026-05-06 15:09:44 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 15:09:46 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:09:46 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:09:47 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:09:51 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:26:42 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:27:25 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:29:47 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:29:48 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:29:48 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=1
+2026-05-06 15:29:48 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 15:29:50 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:30:26 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:32:21 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:40:34 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:40:34 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:44:13 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:44:13 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:44:53 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:44:54 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:44:54 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=43 | 耗时毫秒=1
+2026-05-06 15:44:54 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 15:48:49 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260506154849-843 | 调研对象=国产服务器 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506154838_8312 | structure_template_name=市场调研报告模板
+2026-05-06 15:48:49 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260506154849-843 | 模型=qwen-plus | 提示词字数=7194
+2026-05-06 15:48:51 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260506154849-843 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-06 15:48:51 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260506154849-843 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=7556 | use_search=是 | temperature=0.7
+2026-05-06 15:48:58 | WARNING | Dummy-2 | market_research_app | 事件=API连接错误 | 请求ID=RES-20260506154849-843 | 模型=qwen-plus | 尝试次数=1 | 最大重试次数=3 | 错误信息=HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:997)')))
+2026-05-06 15:51:02 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260506154849-843 | 模型=qwen-plus | 流式=是 | 尝试次数=2 | 耗时毫秒=130959 | 输出字数=7869
+2026-05-06 15:51:02 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260506154849-843 | 字数=7869 | 耗时毫秒=132150
+2026-05-06 15:51:02 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260506154849-843 | 字数=7773 | 耗时毫秒=132152
+2026-05-06 15:51:02 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260506154849-843 | 耗时毫秒=132173 | 结果字数=7773
+2026-05-06 15:51:02 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260506154849-843 | 历史记录ID=1778053862.083425 | 调研对象=国产服务器 | 采购类型=物资类采购 | template_id=user_20260506154838_8312 | template_name=市场调研报告模板 | 结果字数=7773
+2026-05-06 15:51:02 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778053862.083425 | 调研对象=国产服务器 | 耗时毫秒=10
+2026-05-06 15:51:02 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=11
+2026-05-06 15:52:28 | INFO | Dummy-4 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=8
+2026-05-06 15:52:28 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=8
+2026-05-06 15:52:30 | INFO | Dummy-5 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=17
+2026-05-06 15:52:31 | INFO | Dummy-6 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=6
+2026-05-06 15:53:02 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:54:11 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:54:52 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:54:59 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:55:00 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:55:00 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 15:55:00 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 15:55:03 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:56:02 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:56:03 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:56:03 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 15:56:03 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 15:56:07 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 15:59:18 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 15:59:19 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 15:59:19 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 15:59:19 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:02:43 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:02:43 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:02:44 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:02:44 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:05:56 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:05:57 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:05:57 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:05:57 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:06:20 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:09:19 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:09:19 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:10:20 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:10:21 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:10:21 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:10:21 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:11:10 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:12:02 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:12:02 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:12:03 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:12:03 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:14:04 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:14:26 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:14:27 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:14:27 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:14:27 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:14:34 | WARNING | MainThread | market_research_app | 上传结构模板失败: 已存在同名模板「示例模板」，请先重命名文件或删除旧模板
+2026-05-06 16:15:05 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:19:09 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:19:10 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:19:10 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-06 16:19:10 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-06 16:19:25 | INFO | Dummy-2 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=16
+2026-05-06 16:19:53 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:19:55 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:19:56 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:19:58 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:20:30 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-06 16:22:29 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:33:03 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-06 16:33:04 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-06 16:33:04 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=4
+2026-05-06 16:33:04 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=4
+2026-05-06 16:33:19 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 11:06:46 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 11:06:48 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 11:06:48 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=8
+2026-05-08 11:06:48 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=9
+2026-05-08 11:06:53 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 11:06:53 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 11:06:54 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=44 | 耗时毫秒=1
+2026-05-08 11:06:54 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 11:07:31 | INFO | MainThread | market_research_app | 事件=请求测试API连接 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus
+2026-05-08 11:07:31 | INFO | Dummy-2 | market_research_app | 事件=开始测试API连接 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus
+2026-05-08 11:07:31 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=否 | 提示词字数=12 | use_search=否 | temperature=0.7
+2026-05-08 11:07:34 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 模型=qwen-plus | 流式=否 | 尝试次数=1 | 耗时毫秒=2405 | 输出字数=74
+2026-05-08 11:07:34 | INFO | Dummy-2 | market_research_app | 事件=API测试完成 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 耗时毫秒=2406
+2026-05-08 11:07:34 | INFO | MainThread | market_research_app | 事件=API测试结果 | 成功=是
+2026-05-08 11:07:38 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508110738-688 | 调研对象=国产电脑 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=builtin_material_default | structure_template_name=内置默认模板（物资类）
+2026-05-08 11:07:38 | INFO | Dummy-3 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508110738-688 | 模型=qwen-plus | 提示词字数=2297
+2026-05-08 11:07:39 | INFO | Dummy-3 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508110738-688 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 11:07:39 | INFO | Dummy-3 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508110738-688 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=2658 | use_search=是 | temperature=0.7
+2026-05-08 11:09:07 | INFO | Dummy-3 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508110738-688 | 模型=qwen-plus | 流式=是 | 尝试次数=1 | 耗时毫秒=88197 | 输出字数=5974
+2026-05-08 11:09:07 | INFO | Dummy-3 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508110738-688 | 字数=5974 | 耗时毫秒=88964
+2026-05-08 11:09:07 | INFO | Dummy-3 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508110738-688 | 字数=5964 | 耗时毫秒=88967
+2026-05-08 11:09:07 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508110738-688 | 耗时毫秒=88991 | 结果字数=5964
+2026-05-08 11:09:07 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508110738-688 | 历史记录ID=1778209747.768102 | 调研对象=国产电脑 | 采购类型=物资类采购 | template_id=builtin_material_default | template_name=内置默认模板（物资类） | 结果字数=5964
+2026-05-08 11:09:07 | INFO | Dummy-4 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778209747.768102 | 调研对象=国产电脑 | 耗时毫秒=1
+2026-05-08 11:09:07 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=2
+2026-05-08 11:12:24 | INFO | MainThread | market_research_app | 事件=开始导出 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/history/国产电脑市场调研报告_20260508_1112.docx | 字数=5964
+2026-05-08 11:12:24 | INFO | Dummy-5 | market_research_app | 事件=后台任务完成 | 任务=Word导出 | 耗时毫秒=52
+2026-05-08 11:12:24 | INFO | MainThread | market_research_app | 事件=导出完成 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/history/国产电脑市场调研报告_20260508_1112.docx | 耗时毫秒=53
+2026-05-08 11:13:03 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:38:25 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:39:14 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:39:54 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:40:11 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:40:38 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:41:28 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:41:29 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:41:29 | INFO | MainThread | market_research_app | 历史记录加载线程正在停止...
+2026-05-08 14:41:29 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=2
+2026-05-08 14:41:29 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=3
+2026-05-08 14:41:29 | INFO | MainThread | market_research_app | 历史记录加载线程资源已清理
+2026-05-08 14:41:29 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:42:06 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:42:06 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:42:07 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=1
+2026-05-08 14:42:07 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 14:42:22 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:42:23 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:42:23 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=1
+2026-05-08 14:42:23 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-08 14:42:29 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508144229-467 | 调研对象=国产cpu | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=builtin_material_default | structure_template_name=内置默认模板（物资类）
+2026-05-08 14:42:29 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508144229-467 | 模型=qwen-plus | 提示词字数=2301
+2026-05-08 14:42:30 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508144229-467 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 14:42:30 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508144229-467 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=2663 | use_search=是 | temperature=0.7
+2026-05-08 14:42:59 | INFO | MainThread | market_research_app | 事件=请求取消调研 | 请求ID=RES-20260508144229-467 | 模型=qwen-plus
+2026-05-08 14:42:59 | INFO | Dummy-2 | market_research_app | 事件=API调用已取消 | 请求ID=RES-20260508144229-467 | 模型=qwen-plus | 尝试次数=1 | 耗时毫秒=29071
+2026-05-08 14:42:59 | INFO | Dummy-2 | market_research_app | 事件=调研线程已取消 | 请求ID=RES-20260508144229-467 | 耗时毫秒=29801
+2026-05-08 14:42:59 | INFO | MainThread | market_research_app | 事件=调研已取消并保留部分内容 | 请求ID=RES-20260508144229-467 | 耗时毫秒=29834 | 保留字数=1728
+2026-05-08 14:43:08 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508144308-244 | 调研对象=国产cpu | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506154838_8312 | structure_template_name=市场调研报告模板
+2026-05-08 14:43:08 | INFO | Dummy-3 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508144308-244 | 模型=qwen-plus | 提示词字数=42574
+2026-05-08 14:43:08 | INFO | Dummy-3 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508144308-244 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 14:43:08 | INFO | Dummy-3 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508144308-244 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=42936 | use_search=是 | temperature=0.7
+2026-05-08 14:44:10 | INFO | MainThread | market_research_app | 事件=请求取消调研 | 请求ID=RES-20260508144308-244 | 模型=qwen-plus
+2026-05-08 14:44:10 | INFO | Dummy-3 | market_research_app | 事件=API调用已取消 | 请求ID=RES-20260508144308-244 | 模型=qwen-plus | 尝试次数=1 | 耗时毫秒=61733
+2026-05-08 14:44:10 | INFO | Dummy-3 | market_research_app | 事件=调研线程已取消 | 请求ID=RES-20260508144308-244 | 耗时毫秒=62401
+2026-05-08 14:44:10 | INFO | MainThread | market_research_app | 事件=调研已取消并保留部分内容 | 请求ID=RES-20260508144308-244 | 耗时毫秒=62412 | 保留字数=5074
+2026-05-08 14:44:30 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:47:27 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:47:27 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:47:28 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:47:28 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=4
+2026-05-08 14:47:28 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=4
+2026-05-08 14:47:28 | INFO | MainThread | market_research_app | 历史记录加载线程已停止，释放残留资源
+2026-05-08 14:47:28 | INFO | MainThread | market_research_app | 历史记录加载线程资源已清理
+2026-05-08 14:47:28 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:48:43 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:51:38 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:51:38 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:51:39 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=2
+2026-05-08 14:51:39 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 14:51:45 | INFO | Dummy-2 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-08 14:51:50 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-08 14:51:52 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:53:46 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:53:47 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:53:47 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=3
+2026-05-08 14:53:47 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=3
+2026-05-08 14:53:47 | INFO | MainThread | market_research_app | 历史记录加载线程已停止，释放残留资源
+2026-05-08 14:53:47 | INFO | MainThread | market_research_app | 历史记录加载线程资源已清理
+2026-05-08 14:53:47 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:54:02 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:56:15 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:56:16 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:56:16 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=2
+2026-05-08 14:56:16 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 14:56:23 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 14:56:24 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 14:56:24 | INFO | MainThread | market_research_app | 历史记录加载线程正在停止...
+2026-05-08 14:56:24 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=1
+2026-05-08 14:56:24 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 14:56:24 | INFO | MainThread | market_research_app | 历史记录加载线程资源已清理
+2026-05-08 14:56:24 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 14:56:25 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508145625-608 | 调研对象=复印纸 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=builtin_material_default | structure_template_name=内置默认模板（物资类）
+2026-05-08 14:56:25 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508145625-608 | 模型=qwen-plus | 提示词字数=2293
+2026-05-08 14:56:26 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508145625-608 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 14:56:26 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508145625-608 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=2653 | use_search=是 | temperature=0.7
+2026-05-08 14:56:36 | INFO | MainThread | market_research_app | 事件=请求取消调研 | 请求ID=RES-20260508145625-608 | 模型=qwen-plus
+2026-05-08 14:56:36 | INFO | Dummy-2 | market_research_app | 事件=API调用已取消 | 请求ID=RES-20260508145625-608 | 模型=qwen-plus | 尝试次数=1 | 耗时毫秒=10645
+2026-05-08 14:56:36 | INFO | Dummy-2 | market_research_app | 事件=调研线程已取消 | 请求ID=RES-20260508145625-608 | 耗时毫秒=11265
+2026-05-08 14:56:36 | INFO | MainThread | market_research_app | 事件=调研已取消并保留部分内容 | 请求ID=RES-20260508145625-608 | 耗时毫秒=11299 | 保留字数=314
+2026-05-08 14:56:40 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508145640-754 | 调研对象=复印纸 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 14:56:40 | INFO | Dummy-3 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508145640-754 | 模型=qwen-plus | 提示词字数=24126
+2026-05-08 14:56:41 | INFO | Dummy-3 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508145640-754 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 14:56:41 | INFO | Dummy-3 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508145640-754 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=24486 | use_search=是 | temperature=0.7
+2026-05-08 14:57:11 | INFO | MainThread | market_research_app | 事件=请求取消调研 | 请求ID=RES-20260508145640-754 | 模型=qwen-plus
+2026-05-08 14:57:11 | INFO | Dummy-3 | market_research_app | 事件=API调用已取消 | 请求ID=RES-20260508145640-754 | 模型=qwen-plus | 尝试次数=1 | 耗时毫秒=29762
+2026-05-08 14:57:11 | INFO | Dummy-3 | market_research_app | 事件=调研线程已取消 | 请求ID=RES-20260508145640-754 | 耗时毫秒=30510
+2026-05-08 14:57:11 | INFO | MainThread | market_research_app | 事件=调研已取消并保留部分内容 | 请求ID=RES-20260508145640-754 | 耗时毫秒=30601 | 保留字数=2367
+2026-05-08 14:59:50 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:00:37 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:00:37 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:00:38 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=2
+2026-05-08 15:00:38 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 15:00:41 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:00:42 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:00:42 | INFO | MainThread | market_research_app | 历史记录加载线程正在停止...
+2026-05-08 15:00:42 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=45 | 耗时毫秒=2
+2026-05-08 15:00:42 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 15:00:42 | INFO | MainThread | market_research_app | 历史记录加载线程资源已清理
+2026-05-08 15:00:42 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:00:46 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508150046-033 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:00:46 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508150046-033 | 模型=qwen-plus | 提示词字数=24126
+2026-05-08 15:00:46 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508150046-033 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:00:46 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508150046-033 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=24486 | use_search=是 | temperature=0.7
+2026-05-08 15:00:56 | WARNING | Dummy-2 | market_research_app | 事件=API调用超时 | 请求ID=RES-20260508150046-033 | 模型=qwen-plus | 尝试次数=1 | 最大重试次数=3 | 错误信息=HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=10)
+2026-05-08 15:02:17 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:02:38 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:04:10 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508150046-033 | 模型=qwen-plus | 流式=是 | 尝试次数=2 | 耗时毫秒=203995 | 输出字数=20089
+2026-05-08 15:04:10 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508150046-033 | 字数=20089 | 耗时毫秒=204797
+2026-05-08 15:04:10 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508150046-033 | 字数=20089 | 耗时毫秒=204798
+2026-05-08 15:04:10 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508150046-033 | 耗时毫秒=204817 | 结果字数=20089
+2026-05-08 15:04:10 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508150046-033 | 历史记录ID=1778223850.899508 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=20150
+2026-05-08 15:04:10 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778223850.899508 | 调研对象=打印机 | 耗时毫秒=9
+2026-05-08 15:04:10 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=9
+2026-05-08 15:05:04 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:09:16 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:10:29 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:10:30 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:10:30 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=46 | 耗时毫秒=8
+2026-05-08 15:10:30 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=8
+2026-05-08 15:10:40 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508151040-910 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:10:40 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508151040-910 | 模型=qwen-plus | 提示词字数=24126
+2026-05-08 15:10:41 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508151040-910 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:10:41 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508151040-910 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=24486 | use_search=是 | temperature=0.7
+2026-05-08 15:12:49 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-08 15:12:50 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-08 15:12:50 | INFO | Dummy-5 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-08 15:13:50 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508151040-910 | 模型=qwen-plus | 流式=是 | 尝试次数=1 | 耗时毫秒=188569 | 输出字数=20098
+2026-05-08 15:13:50 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508151040-910 | 字数=20098 | 耗时毫秒=189203
+2026-05-08 15:13:50 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508151040-910 | 字数=20098 | 耗时毫秒=189204
+2026-05-08 15:13:50 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508151040-910 | 耗时毫秒=189233 | 结果字数=20098
+2026-05-08 15:13:50 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508151040-910 | 历史记录ID=1778224430.192076 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=20098
+2026-05-08 15:13:50 | INFO | Dummy-6 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778224430.192076 | 调研对象=打印机 | 耗时毫秒=16
+2026-05-08 15:13:50 | INFO | Dummy-6 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=16
+2026-05-08 15:15:58 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:19:04 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:19:56 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:19:57 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:19:57 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=47 | 耗时毫秒=8
+2026-05-08 15:19:57 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=8
+2026-05-08 15:20:04 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508152004-798 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:20:04 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508152004-798 | 模型=qwen-plus | 提示词字数=3510
+2026-05-08 15:20:05 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508152004-798 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:20:05 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508152004-798 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=3870 | use_search=是 | temperature=0.7
+2026-05-08 15:20:14 | WARNING | Dummy-2 | market_research_app | 事件=API连接错误 | 请求ID=RES-20260508152004-798 | 模型=qwen-plus | 尝试次数=1 | 最大重试次数=3 | 错误信息=HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-05-08 15:21:27 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508152004-798 | 模型=qwen-plus | 流式=是 | 尝试次数=2 | 耗时毫秒=81900 | 输出字数=4885
+2026-05-08 15:21:27 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508152004-798 | 字数=4885 | 耗时毫秒=82704
+2026-05-08 15:21:27 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508152004-798 | 字数=4885 | 耗时毫秒=82705
+2026-05-08 15:21:27 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508152004-798 | 耗时毫秒=82743 | 结果字数=4885
+2026-05-08 15:21:27 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508152004-798 | 历史记录ID=1778224887.567801 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=4946
+2026-05-08 15:21:27 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778224887.567801 | 调研对象=打印机 | 耗时毫秒=14
+2026-05-08 15:21:27 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=15
+2026-05-08 15:22:09 | INFO | MainThread | market_research_app | 事件=开始导出 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1522.docx | 字数=4946
+2026-05-08 15:22:09 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=Word导出 | 耗时毫秒=72
+2026-05-08 15:22:09 | INFO | MainThread | market_research_app | 事件=导出完成 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1522.docx | 耗时毫秒=73
+2026-05-08 15:22:34 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:22:38 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:22:39 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:22:39 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=48 | 耗时毫秒=7
+2026-05-08 15:22:39 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=8
+2026-05-08 15:22:46 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508152246-201 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:22:46 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508152246-201 | 模型=qwen-plus | 提示词字数=4012
+2026-05-08 15:22:46 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508152246-201 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:22:46 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508152246-201 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=4372 | use_search=是 | temperature=0.7
+2026-05-08 15:23:56 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508152246-201 | 模型=qwen-plus | 流式=是 | 尝试次数=1 | 耗时毫秒=70215 | 输出字数=4522
+2026-05-08 15:23:56 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508152246-201 | 字数=4522 | 耗时毫秒=70624
+2026-05-08 15:23:56 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508152246-201 | 字数=4496 | 耗时毫秒=70625
+2026-05-08 15:23:56 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508152246-201 | 耗时毫秒=70656 | 结果字数=4496
+2026-05-08 15:23:56 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508152246-201 | 历史记录ID=1778225036.925708 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=4496
+2026-05-08 15:23:56 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778225036.925708 | 调研对象=打印机 | 耗时毫秒=8
+2026-05-08 15:23:56 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=9
+2026-05-08 15:24:15 | INFO | MainThread | market_research_app | 事件=开始导出 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1524.docx | 字数=4496
+2026-05-08 15:24:15 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=Word导出 | 耗时毫秒=47
+2026-05-08 15:24:15 | INFO | MainThread | market_research_app | 事件=导出完成 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1524.docx | 耗时毫秒=47
+2026-05-08 15:26:16 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:44:41 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:44:42 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:44:42 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=49 | 耗时毫秒=2
+2026-05-08 15:44:42 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-08 15:49:52 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:51:25 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:51:25 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:51:25 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=49 | 耗时毫秒=2
+2026-05-08 15:51:26 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=3
+2026-05-08 15:51:29 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:51:32 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508155132-340 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:51:32 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508155132-340 | 模型=qwen-plus | 提示词字数=3510
+2026-05-08 15:51:32 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508155132-340 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:51:32 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508155132-340 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=3870 | 最大输出Tokens=16000 | use_search=是 | temperature=0.7
+2026-05-08 15:52:40 | WARNING | Dummy-2 | market_research_app | 事件=API连接错误 | 请求ID=RES-20260508155132-340 | 模型=qwen-plus | 尝试次数=1 | 最大重试次数=3 | 错误信息=HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out.
+2026-05-08 15:52:52 | WARNING | Dummy-2 | market_research_app | 事件=API调用超时 | 请求ID=RES-20260508155132-340 | 模型=qwen-plus | 尝试次数=2 | 最大重试次数=3 | 错误信息=HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=10)
+2026-05-08 15:54:28 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508155132-340 | 模型=qwen-plus | 流式=是 | 尝试次数=3 | 耗时毫秒=175500 | 输出字数=6191
+2026-05-08 15:54:28 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508155132-340 | 字数=6191 | 耗时毫秒=176045
+2026-05-08 15:54:28 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508155132-340 | 字数=6191 | 耗时毫秒=176045
+2026-05-08 15:54:28 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508155132-340 | 耗时毫秒=176080 | 结果字数=6191
+2026-05-08 15:54:28 | WARNING | MainThread | market_research_app | 最终结果短于已接收流式缓存，已使用流式缓存作为最终报告: final=6191, stream=8454
+2026-05-08 15:54:28 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508155132-340 | 历史记录ID=1778226868.458018 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=8515
+2026-05-08 15:54:28 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778226868.458018 | 调研对象=打印机 | 耗时毫秒=16
+2026-05-08 15:54:28 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=17
+2026-05-08 15:55:14 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-08 15:55:25 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-08 15:55:26 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-08 15:55:26 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=50 | 耗时毫秒=9
+2026-05-08 15:55:26 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=10
+2026-05-08 15:55:36 | INFO | MainThread | market_research_app | 事件=开始调研 | 请求ID=RES-20260508155536-044 | 调研对象=打印机 | 模型=qwen-plus | 模板=标准 | 字数设置=3000-5000 | 厂家数量=3 | 采购类型=物资类采购 | structure_template_id=user_20260506152959_2265 | structure_template_name=示例模板
+2026-05-08 15:55:36 | INFO | Dummy-2 | market_research_app | 事件=调研线程启动 | 请求ID=RES-20260508155536-044 | 模型=qwen-plus | 提示词字数=3510
+2026-05-08 15:55:36 | INFO | Dummy-2 | market_research_app | 事件=收到API响应 | 请求ID=RES-20260508155536-044 | 流式=否 | 来源=duckduckgo_html | 数量=0
+2026-05-08 15:55:36 | INFO | Dummy-2 | market_research_app | 事件=开始调用API | 请求ID=RES-20260508155536-044 | 接口地址=https://dashscope.aliyuncs.com/compatible-mode/v1 | 模型=qwen-plus | 流式=是 | 提示词字数=3870 | 最大输出Tokens=16000 | use_search=是 | temperature=0.7
+2026-05-08 15:56:54 | INFO | Dummy-2 | market_research_app | 事件=API调用完成 | 请求ID=RES-20260508155536-044 | 模型=qwen-plus | 流式=是 | 尝试次数=1 | 耗时毫秒=77633 | 输出字数=5144
+2026-05-08 15:56:54 | INFO | Dummy-2 | market_research_app | 事件=调研原始结果已获取 | 请求ID=RES-20260508155536-044 | 字数=5144 | 耗时毫秒=78055
+2026-05-08 15:56:54 | INFO | Dummy-2 | market_research_app | 事件=调研线程完成 | 请求ID=RES-20260508155536-044 | 字数=5144 | 耗时毫秒=78056
+2026-05-08 15:56:54 | INFO | MainThread | market_research_app | 事件=调研结果已生成 | 请求ID=RES-20260508155536-044 | 耗时毫秒=78095 | 结果字数=5144
+2026-05-08 15:56:54 | INFO | MainThread | market_research_app | 事件=历史记录已加入写入队列 | 请求ID=RES-20260508155536-044 | 历史记录ID=1778227014.170171 | 调研对象=打印机 | 采购类型=物资类采购 | template_id=user_20260506152959_2265 | template_name=示例模板 | 结果字数=5205
+2026-05-08 15:56:54 | INFO | Dummy-3 | market_research_app | 事件=历史记录已写入磁盘 | 历史记录ID=1778227014.170171 | 调研对象=打印机 | 耗时毫秒=10
+2026-05-08 15:56:54 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史记录写入 | 耗时毫秒=11
+2026-05-08 15:59:05 | INFO | MainThread | market_research_app | 事件=开始导出 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1559.docx | 字数=5205
+2026-05-08 15:59:05 | INFO | Dummy-4 | market_research_app | 事件=后台任务完成 | 任务=Word导出 | 耗时毫秒=83
+2026-05-08 15:59:05 | INFO | MainThread | market_research_app | 事件=导出完成 | 导出类型=Word文档 | 导出场景=Word文档 | 文件路径=E:/Trae CN/projects/AI/v6/打印机市场调研报告_20260508_1559.docx | 耗时毫秒=84
+2026-05-08 15:59:41 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 08:53:47 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 08:53:48 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 08:53:48 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=4
+2026-05-09 08:53:48 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=5
+2026-05-09 09:19:46 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 09:19:47 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 09:19:47 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=1
+2026-05-09 09:19:47 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-09 09:23:00 | INFO | Dummy-2 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-09 09:23:01 | INFO | Dummy-3 | market_research_app | 事件=后台任务完成 | 任务=历史详情加载 | 耗时毫秒=0
+2026-05-09 11:02:03 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 11:23:57 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 11:23:58 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 11:23:58 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=1
+2026-05-09 11:23:58 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=3
+2026-05-09 11:57:37 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 14:14:42 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 14:14:43 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 14:14:44 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=9
+2026-05-09 14:14:44 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=9
+2026-05-09 14:15:13 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 14:15:14 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 14:15:14 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=1
+2026-05-09 14:15:14 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-09 14:15:15 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 14:42:17 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 14:42:20 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 14:42:21 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-09 14:42:24 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 14:42:24 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 14:42:25 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=1
+2026-05-09 14:42:25 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=1
+2026-05-09 17:43:02 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-09 17:43:03 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-09 17:43:03 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=4
+2026-05-09 17:43:03 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=4
+2026-05-09 17:43:04 | INFO | MainThread | market_research_app | 已保存 API 配置
+2026-05-13 20:25:59 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-13 20:26:00 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-13 20:26:01 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=13
+2026-05-13 20:26:01 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=14
+2026-05-13 20:33:10 | INFO | MainThread | market_research_app | 事件=Qt平台插件路径已就绪 | 文件路径=E:\Trae CN\projects\AI\v6\venv\lib\site-packages\PyQt5\Qt5\plugins\platforms
+2026-05-13 20:33:10 | INFO | MainThread | market_research_app | 已加载本地 API 配置
+2026-05-13 20:33:11 | INFO | Dummy-1 | market_research_app | 事件=历史记录加载完成 | 来源=索引文件 | 数量=51 | 耗时毫秒=1
+2026-05-13 20:33:11 | INFO | Dummy-1 | market_research_app | 事件=后台任务完成 | 任务=历史记录加载 | 耗时毫秒=2
+2026-05-13 20:33:11 | INFO | MainThread | market_research_app | 已保存 API 配置

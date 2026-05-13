@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user_20260506152959_2265",
+    "name": "示例模板",
+    "source": "user",
+    "type": "物资类采购",
+    "file_path": "e:\\Trae CN\\projects\\AI\\v6\\config\\templates\\user_20260506152959_2265_示例模板.docx",
+    "created_at": "2026-05-06T15:29:59.869685"
+  },
+  {
+    "id": "user_20260506154838_8312",
+    "name": "市场调研报告模板",
+    "source": "user",
+    "type": "物资类采购",
+    "file_path": "e:\\Trae CN\\projects\\AI\\v6\\config\\templates\\user_20260506154838_8312_市场调研报告模板.docx",
+    "created_at": "2026-05-06T15:48:38.072636"
+  },
+  {
+    "id": "user_20260506161444_9484",
+    "name": "示例模板",
+    "source": "user",
+    "type": "服务类采购",
+    "file_path": "e:\\Trae CN\\projects\\AI\\v6\\config\\templates\\user_20260506161444_9484_示例模板.docx",
+    "created_at": "2026-05-06T16:14:44.555862"
+  }
+]

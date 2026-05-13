@@ -1,0 +1,26 @@
+{
+  "model_name": "qwen-plus",
+  "custom_models": [
+    {
+      "model_id": "1111",
+      "base_url": "rsafd"
+    }
+  ],
+  "model_profiles": {
+    "qwen-plus": {
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "remember_api_key": true,
+      "api_key": "sk-267f67e53fec410687b164bffbdaf273"
+    },
+    "glm-5.1": {
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "remember_api_key": true,
+      "api_key": "b0d3c7886cf148928bea48afc2c97e9b.E4zUZD0qeA9roR7U"
+    },
+    "1111": {
+      "base_url": "rsafd",
+      "remember_api_key": false
+    }
+  },
+  "theme": "dark"
+}
