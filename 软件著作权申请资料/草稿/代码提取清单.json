@@ -1,0 +1,33 @@
+{
+  "software_name": "AI市场调研软件",
+  "version": "V1.0",
+  "project_root": "E:\\Trae CN\\projects\\AI\\v6",
+  "file_count": 1,
+  "material_line_count": 7599,
+  "source_line_count": 7597,
+  "selected_source_line_count": 7597,
+  "lines_per_page": 60,
+  "total_pages": 127,
+  "target_pages": 60,
+  "available_candidate_line_count": 7600,
+  "available_candidate_pages": 127,
+  "supplement_status": "候选源码可达到前30页/后30页要求",
+  "mode": "front30_back30",
+  "selection_file": "软件著作权申请资料\\草稿\\代码文件选择.json",
+  "outputs": [
+    "代码-前30页.md",
+    "代码-后30页.md"
+  ],
+  "files": [
+    {
+      "path": "v6-1.py",
+      "source_line_count": 7597,
+      "selected_line_start": 1,
+      "selected_line_end": 7597,
+      "selected_line_count": 7597,
+      "material_line_start": 1,
+      "material_line_end": 7599
+    }
+  ],
+  "safe_software_filename": "AI市场调研软件"
+}

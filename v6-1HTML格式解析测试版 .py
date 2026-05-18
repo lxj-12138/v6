@@ -8800,8 +8800,6 @@ def main():
             pass
         app.quit()
         return 130
-    
-print("程序已退出")
 
 if __name__ == "__main__":
     try:
@@ -8809,5 +8807,3 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         logger.info("启动阶段收到控制台中断信号，程序已退出")
         sys.exit(130)
-
-

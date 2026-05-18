@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo *)",
+      "Bash(python3 scripts/check_environment.py --out-dir \"软件著作权申请资料\")",
+      "Bash(python \"/c/Users/lxj/.claude/skills/software-copyright-materials/scripts/check_environment.py\" --out-dir \"软件著作权申请资料\")",
+      "Bash(dotnet --list-sdks)",
+      "Bash(export DOTNET_CLI_UI_LANGUAGE=en)",
+      "Bash(dotnet restore *)",
+      "Bash(dotnet nuget *)",
+      "Bash(dotnet build *)",
+      "Bash(export LANG=en_US.UTF-8)",
+      "Bash(bash \"/c/Users/lxj/.claude/skills/software-copyright-materials/vendor/docx-toolkit/scripts/env_check.sh\")",
+      "Bash(echo \"EXIT_CODE=$?\")",
+      "Bash(cd \"e:/Trae CN/projects/AI/v6\" && rm -f \"软件著作权申请资料/环境检查.json\" \"软件著作权申请资料/环境检查.md\" && python \"/c/Users/lxj/.claude/skills/software-copyright-materials/scripts/check_environment.py\" --out-dir \"软件著作权申请资料\" 2>&1)",
+      "Bash(python -c ' *)",
+      "Bash(python \"/c/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage environment --note \"用户选择安装完整DOCX环境。安装了.NET 8.0.421 SDK，通过华为云镜像restore NuGet包并build成功。修复了Windows上bash UTF-16-LE编码导致的env_check脚本失败问题。\")",
+      "Bash(python \"/c/Users/lxj/.claude/skills/software-copyright-materials/scripts/analyze_project.py\" --project \"e:/Trae CN/projects/AI/v6\" --out \"软件著作权申请资料/analysis/project.json\")",
+      "Bash(python \"/c/Users/lxj/.claude/skills/software-copyright-materials/scripts/generate_business_context.py\" --project \"e:/Trae CN/projects/AI/v6\" --analysis \"软件著作权申请资料/analysis/project.json\" --software-name \"AI市场调研软件\" --out-dir \"软件著作权申请资料/草稿\")",
+      "Bash(python /c/Users/lxj/.claude/skills/software-copyright-materials/scripts/generate_business_context.py --project 'e:/Trae CN/projects/AI/v6' --analysis 软件著作权申请资料/analysis/project.json --software-name AI市场调研软件 --out-dir 软件著作权申请资料/草稿 --model-context '{ *)",
+      "Bash(python C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/extract_code_material.py --project 'e:/Trae CN/projects/AI/v6' --analysis 软件著作权申请资料/analysis/project.json --selection 软件著作权申请资料/草稿/代码文件选择.json --software-name AI市场调研软件 --version V1.0 --out-dir 软件著作权申请资料/草稿)",
+      "Bash(mkdir -p \"软件著作权申请资料/analysis\" \"软件著作权申请资料/草稿\" \"软件著作权申请资料/正式资料\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/analyze_project.py\" --project \"e:/Trae CN/projects/AI/v6\" --out \"软件著作权申请资料/analysis/project.json\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/extract_code_material.py\" --project \"e:/Trae CN/projects/AI/v6\" --analysis \"软件著作权申请资料/analysis/project.json\" --selection \"软件著作权申请资料/草稿/代码文件选择.json\" --software-name \"AI市场调研软件\" --version \"V1.0\" --out-dir \"软件著作权申请资料/草稿\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/build_docx_from_md.py\" --workdir \"软件著作权申请资料\" --software-name \"AI市场调研软件\" --version \"V1.0\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage business --note \"用户已确认\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage code-selection --note \"用户已确认\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage screenshot-method --method skip --note \"用户选择跳过截图\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage application-fields --note \"用户已确认全部字段\")",
+      "Bash(python \"C:/Users/lxj/.claude/skills/software-copyright-materials/scripts/confirm_stage.py\" --workdir \"软件著作权申请资料\" --stage markdown --note \"用户确认全部草稿\")"
+    ]
+  }
+}

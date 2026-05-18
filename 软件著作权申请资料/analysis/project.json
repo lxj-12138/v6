@@ -1,0 +1,39 @@
+{
+  "project_root": "E:\\Trae CN\\projects\\AI\\v6",
+  "project_name": "v6",
+  "software_name_candidate": "v6",
+  "package": {
+    "name": "",
+    "path": "",
+    "version": "V1.0",
+    "scripts": {},
+    "dependency_names": []
+  },
+  "frameworks": [],
+  "language": "JavaScript",
+  "source": {
+    "file_count": 5,
+    "line_count": 471,
+    "extension_counts": {
+      ".js": 5
+    },
+    "category_counts": {
+      "utility": 5
+    },
+    "categorized_files": {
+      "utility": [
+        "venv/Lib/site-packages/PyQt5/Qt5/qml/QtQuick/Controls/Private/CalendarUtils.js",
+        "venv/Lib/site-packages/PyQt5/Qt5/qml/QtQuick/Controls/Private/StackView.js",
+        "venv/Lib/site-packages/PyQt5/Qt5/qml/QtQuick/Controls/Private/style.js",
+        "venv/Lib/site-packages/PyQt5/Qt5/qml/QtTest/testlogger.js",
+        "venv/Lib/site-packages/urllib3/contrib/emscripten/emscripten_fetch_worker.js"
+      ]
+    }
+  },
+  "routes": [
+    "/"
+  ],
+  "readme_excerpt": "",
+  "run_command_candidates": [],
+  "feature_candidates": []
+}

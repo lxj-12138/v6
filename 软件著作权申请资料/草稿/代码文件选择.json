@@ -1,0 +1,23 @@
+{
+  "project_root": "E:\\Trae CN\\projects\\AI\\v6",
+  "target_pages": 60,
+  "lines_per_page": 60,
+  "estimated_selected_lines": 7598,
+  "estimated_selected_pages": 127,
+  "files": [
+    {
+      "path": "v6-1.py",
+      "selected": true,
+      "start_line": 1,
+      "end_line": null,
+      "line_count": 7598,
+      "priority": 100,
+      "selection_tier": "core",
+      "evidence": "主程序文件",
+      "model_reason": "单文件PyQt5桌面应用，包含全部功能实现"
+    }
+  ],
+  "user_confirmed": true,
+  "confirmation_note": "用户已确认",
+  "confirmed_at": "2026-05-14T06:46:53+00:00"
+}
